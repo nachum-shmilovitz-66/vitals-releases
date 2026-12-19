@@ -1,23 +1,51 @@
 # Vitals
 
-Installers for **Vitals**, a macOS app that keeps an eye on your Mac's health: it shows which apps use the most CPU,
-memory and battery, finds what keeps the Mac awake, frees disk space safely, and checks the health of the battery,
-disk, memory and cooling. By Shmilovitz.
+Installers for **Vitals**, an app that keeps an eye on your computer's or phone's health. On **macOS, Windows and
+Linux** it shows which apps use the most CPU, memory, battery and network, finds what keeps the computer awake, frees
+disk space safely, and checks the health of the battery, disk, memory and cooling. On **Android** it watches the
+phone's battery, memory, storage, temperature and network, and cleans space through the system's Trash. By Shmilovitz.
 
 This repository holds only the released installers. Download them from
-[Releases](https://github.com/nachum-shmilovitz-66/vitals-releases/releases/latest).
+[Releases](https://github.com/nachum-shmilovitz-66/vitals-releases/releases/latest): the latest release always has
+every file below.
 
 ## Install
 
 | System | File | How |
 |---|---|---|
 | macOS 12 or later (Apple silicon and Intel) | `Vitals-<version>.pkg` | Open it and follow the installer (signed and notarized by Apple). |
+| Windows 10 or 11, x64 | `Vitals-<version>-Setup-x64.exe` | Run it and allow it to make changes (it installs into Program Files). |
+| Windows 10 or 11, ARM64 | `Vitals-<version>-Setup-arm64.exe` | Run it and allow it to make changes (it installs into Program Files). |
+| Ubuntu, Debian and other .deb systems, x64 | `Vitals-<version>-linux-amd64.deb` | `sudo apt install ./Vitals-<version>-linux-amd64.deb` |
+| Ubuntu, Debian and other .deb systems, ARM64 | `Vitals-<version>-linux-arm64.deb` | `sudo apt install ./Vitals-<version>-linux-arm64.deb` |
+| Other Linux, x64 (Fedora, Arch…) | `Vitals-<version>-x86_64.AppImage` | `chmod +x Vitals-<version>-x86_64.AppImage`, then run it. |
+| Android 10 or later | `Vitals-Android-<version>.apk` | Open it on the phone and allow your browser or file manager to install apps when Android asks. |
 
-Check a download against `SHA256SUMS`: `shasum -a 256 -c SHA256SUMS --ignore-missing`.
+**Windows:** the installer is not code-signed yet, so SmartScreen may say "Windows protected your PC". Choose
+**More info**, then **Run anyway**. Check the download against `SHA256SUMS` first if you want to be sure it is this
+one.
 
-Vitals checks this page for new versions and offers the installer when one is out.
+**Linux:** Vitals needs X11 or XWayland. GNOME shows the tray icon only with the AppIndicator extension, so the tray
+is off by default there.
+
+**Android:** Vitals is not in the Play Store yet. Google Play Protect may ask before installing an app from outside
+it; the APK is signed with Vitals's own key, so later versions install over it. To name the apps behind battery use, data use
+and storage, Vitals asks for Usage Access in Settings.
+
+## Check a download
+
+`SHA256SUMS` lists the checksum of every file in the release.
+
+- macOS and Linux: `shasum -a 256 -c SHA256SUMS --ignore-missing` (or `sha256sum -c SHA256SUMS --ignore-missing`).
+- Windows (PowerShell): `Get-FileHash .\Vitals-<version>-Setup-x64.exe` and compare it with the line in `SHA256SUMS`.
+
+## Updates
+
+The desktop apps check this page for new versions and offer the installer for your system when one is out. The
+Android app has no update check: download the new APK from here.
 
 ## Privacy
 
-Vitals stores only its settings. It never sends what it measures anywhere. The update check asks GitHub for the
-latest release and sends nothing about you or your Mac; Send Feedback sends only what you write and choose to attach.
+Vitals stores only its settings. It never sends what it measures anywhere. The desktop apps' update check asks GitHub
+for the latest release and sends nothing about you or your device; Send Feedback sends only what you write and choose
+to attach.
