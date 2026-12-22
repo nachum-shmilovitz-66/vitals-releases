@@ -46,6 +46,8 @@ Android app has no update check: download the new APK from here.
 
 ## Privacy
 
-Vitals stores only its settings. It never sends what it measures anywhere. The desktop apps' update check asks GitHub
+Vitals stores only its settings and, on the desktop, the descriptions of programs you looked up on the web. It never
+sends what it measures anywhere. **Look It Up** and **Search the Web** in the desktop apps run only when you click them:
+they send a program's name to Wikipedia or DuckDuckGo, and nothing else about you or your computer. The desktop apps' update check asks GitHub
 for the latest release and sends nothing about you or your device; Send Feedback sends only what you write and choose
 to attach.
