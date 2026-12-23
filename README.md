@@ -41,13 +41,14 @@ and storage, Vitals asks for Usage Access in Settings.
 
 ## Updates
 
-The desktop apps check this page for new versions and offer the installer for your system when one is out. The
-Android app has no update check: download the new APK from here.
+The apps check this page for new versions: the desktop apps offer the installer for your system, and the Android app
+(0.3.0 or later) checks once a day and offers the new APK. A new version is announced with a notification, once.
 
 ## Privacy
 
 Vitals stores only its settings and, on the desktop, the descriptions of programs you looked up on the web. It never
 sends what it measures anywhere. **Look It Up** and **Search the Web** in the desktop apps run only when you click them:
-they send a program's name to Wikipedia or DuckDuckGo, and nothing else about you or your computer. The desktop apps' update check asks GitHub
-for the latest release and sends nothing about you or your device; Send Feedback sends only what you write and choose
-to attach.
+they send a program's name to Wikipedia or DuckDuckGo, and nothing else about you or your computer. The update check asks GitHub
+for the latest release and sends nothing about you or your device; you can turn it off in Settings. Send Feedback runs only when you press Send: it sends what you
+write and choose to attach, with the name and model of the device, its system and the Vitals version. Reports are kept in
+the developer's private store on Cloudflare and deleted after 12 months.
