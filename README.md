@@ -42,7 +42,7 @@ and storage, Vitals asks for Usage Access in Settings.
 ## Updates
 
 The apps check this page for new versions: the desktop apps offer the installer for your system, and the Android app
-(0.3.0 or later) checks once a day; from 0.3.1 it also downloads and installs the new version itself, after you tap. A new version is announced with a notification, once.
+(0.3.0 or later) checks once a day, and from 0.3.3 also every time it starts; from 0.3.1 it also downloads and installs the new version itself, after you tap. A new version is announced with a notification, once.
 
 ## Privacy
 
